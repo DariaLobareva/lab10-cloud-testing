@@ -1,0 +1,6 @@
+boto3==1.44.23
+pandas==2.1.4
+pytest==7.4.0
+docker==7.2.0
+requests==2.34.2
+python-dotenv==1.2.4
